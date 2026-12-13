@@ -1,8 +1,8 @@
-ipykernel
-numpy
 pandas
-pyarrow
-implicit
-scipy
-psutil
-threadpoolctl
+numpy
+matplotlib
+seaborn
+scikit-learn
+openpyxl
+joblib
+jupyter
